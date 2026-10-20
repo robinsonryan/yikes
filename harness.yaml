@@ -1,0 +1,4 @@
+schema: 1
+project: yikes
+profile: laravel-package
+add: [vue, typescript, tailwind, nuxt-ui]
