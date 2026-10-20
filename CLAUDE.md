@@ -11,13 +11,8 @@ Composer name: `robinsonryan/yikes` — a **library**, not an application.
 
 ## Conventions
 
-@import ./constitution.md
-@import ./imports/package-conventions.md
-@import ./imports/package-quality-gate.md
-@import ./imports/testing-conventions.md
-@import ./imports/php-conventions.md
-@import ./imports/git-conventions.md
-@import ./imports/frontend-conventions.md
+@.claude/constitution.md
+@.claude/stack.md
 
 > `frontend-conventions.md` **is** imported here — unlike most first-party packages,
 > yikes has a real frontend half (Vue 3 + Vite + Tailwind 4 + Vitest). The other
@@ -28,9 +23,9 @@ Composer name: `robinsonryan/yikes` — a **library**, not an application.
 > question genuinely calls for it; do not load them by default.
 
 > `.claude/` is a set of **harness symlinks** and is gitignored — a fresh clone has
-> none of them and the `@import`s above resolve to nothing. If a convention file is
+> none of them and the imports above resolve to nothing. If a convention file is
 > missing, restore the link rather than guessing:
-> `~/workspace/harness/link.sh project laravel-package $(pwd)`
+> `harness stack apply`
 
 ## Architecture: a prebuilt, self-contained island
 
