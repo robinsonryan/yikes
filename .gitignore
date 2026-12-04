@@ -16,3 +16,5 @@ composer.lock
 .pint.cache
 
 .eslintcache
+.workspace
+start.log
